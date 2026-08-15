@@ -288,7 +288,6 @@ export default function InputScreen({ settings, onSettingsChange, onStartReading
           {/* Start Button */}
           <button
             onClick={handleStartReading}
-            disabled={loading}
             style={{
               padding: '14px 28px',
               backgroundColor: 'var(--accent-blue)',
@@ -297,15 +296,14 @@ export default function InputScreen({ settings, onSettingsChange, onStartReading
               fontWeight: '600',
               borderRadius: '8px',
               border: 'none',
-              cursor: loading ? 'not-allowed' : 'pointer',
-              opacity: loading ? 0.6 : 1,
+              cursor: 'pointer',
               transition: 'all 0.2s ease',
               marginTop: '12px'
             }}
-            onMouseEnter={(e) => !loading && (e.target.style.backgroundColor = '#3a7bc8')}
+            onMouseEnter={(e) => (e.target.style.backgroundColor = '#3a7bc8')}
             onMouseLeave={(e) => (e.target.style.backgroundColor = 'var(--accent-blue)')}
           >
-            {loading ? 'Loading...' : 'Start Reading'}
+            Start Reading
           </button>
         </div>
       </main>
