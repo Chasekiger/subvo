@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-light: #f8f9fa;
+  --text-dark: #2c3e50;
+  --accent-blue: #4a90e2;
+  --border-grey: #d4d9e0;
+  --grey-300: #e8ebed;
+  --accent-light: rgba(74, 144, 226, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+  letter-spacing: -0.3px;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Global button styles */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+button.primary {
+  background-color: var(--accent-blue);
+  color: white;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+button.primary:hover {
+  background-color: #3a7bc8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+button.secondary {
+  background-color: var(--grey-300);
+  color: var(--text-dark);
+  padding: 8px 16px;
+  font-weight: 500;
+}
+
+button.secondary:hover {
+  background-color: var(--border-grey);
+}
+
+/* Input styles */
+input, textarea {
+  font-family: inherit;
+  border: 2px solid var(--border-grey);
+  border-radius: 6px;
+  padding: 12px;
+  background-color: white;
+  color: var(--text-dark);
+  transition: border-color 0.2s ease;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-size: 14px;
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Title bubble effect */
+.title-bubble {
+  position: relative;
+  display: inline-block;
+  padding: 16px 40px;
+  background: linear-gradient(135deg, rgba(74, 144, 226, 0.15) 0%, rgba(74, 144, 226, 0.05) 100%);
+  border-radius: 50px;
+  border: 1px solid rgba(74, 144, 226, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.title-bubble h1 {
+  font-size: 36px;
+  background: linear-gradient(135deg, var(--accent-blue) 0%, #2c7fd9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+/* Card glassmorphism */
+.card-glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
