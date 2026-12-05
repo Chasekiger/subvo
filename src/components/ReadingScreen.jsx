@@ -45,13 +45,7 @@ export default function ReadingScreen({ text, settings, onSettingsChange, onBack
       }
 
       // Calculate base delay
-      let delay = (60000 / settings.wpm) * settings.chunkSize
-
-      // Add 0.5s pause if chunk contains sentence punctuation (period, exclamation, question mark)
-      const currentChunk = chunks[index]
-      if (currentChunk && /[.!?]/.test(currentChunk)) {
-        delay += 500
-      }
+      const delay = (60000 / settings.wpm) * settings.chunkSize
 
       // Schedule next advance
       intervalId = setTimeout(() => {
